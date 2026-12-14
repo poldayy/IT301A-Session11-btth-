@@ -1,0 +1,8 @@
+| Hàm | n | Trước (ms) | Sau (ms) |
+|---|---:|---:|---:|
+| move_all_to_backup | 25000 | 70.263 | 0.190 |
+| move_all_to_backup | 50000 | 274.845 | 0.382 |
+| move_all_to_backup | 100000 | 1189.178 | 0.907 |
+| waiting_position | 25000 | 4.004 | 0.857 |
+| waiting_position | 50000 | 16.089 | 1.716 |
+| waiting_position | 100000 | 70.556 | 3.251 |

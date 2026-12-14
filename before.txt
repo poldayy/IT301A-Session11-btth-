@@ -1,0 +1,49 @@
+....FF..                                                                 [100%]
+=================================== FAILURES ===================================
+______________________________ test_em_note_full _______________________________
+
+    def test_em_note_full():
+>       r = ExamRoom(2, 2); r.log.extend(['A','B']); ai.note(r,'C'); assert list(r.log) == ['B','C']
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert ['C', 'A'] == ['B', 'C']
+E         
+E         At index 0 diff: 'C' != 'B'
+E         
+E         Full diff:
+E           [
+E         -     'B',
+E               'C',
+E         +     'A',
+E           ]
+
+test_ai_phong_thi.py:16: AssertionError
+______________________________ test_em_peek_empty ______________________________
+
+    def test_em_peek_empty():
+>       assert ai.peek_next(ExamRoom(2)) is None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_ai_phong_thi.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+room = <phong_thi.ExamRoom object at 0x7f618f112450>
+
+    def peek_next(room):
+>       return room.waiting[0]
+               ^^^^^^^^^^^^^^^
+E       IndexError: deque index out of range
+
+ai_phong_thi_before.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_ai_phong_thi.py::test_em_note_full - AssertionError: assert ['C', 'A'] == ['B', 'C']
+  
+  At index 0 diff: 'C' != 'B'
+  
+  Full diff:
+    [
+  -     'B',
+        'C',
+  +     'A',
+    ]
+FAILED test_ai_phong_thi.py::test_em_peek_empty - IndexError: deque index out of range
+2 failed, 6 passed in 0.10s
